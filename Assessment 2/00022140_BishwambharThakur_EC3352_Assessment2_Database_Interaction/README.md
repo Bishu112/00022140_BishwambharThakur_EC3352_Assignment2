@@ -4,7 +4,7 @@
 
 Redline Royale is a full-stack e-commerce web application built with **PHP** and **MySQL/MariaDB**. It delivers a complete online retail experience - from browsing a curated catalogue and cash-on-delivery checkout, to customer order tracking, vendor storefronts, and a full admin back office.
 
-![Redline Royale homepage](screenshots/01-home.jpg)
+![Redline Royale homepage](screenshots/home.png)
 
 ---
 
@@ -54,41 +54,21 @@ The interface is fully responsive, keyboard-friendly and uses semantic HTML, ARI
 
 | Home | Shop |
 | --- | --- |
-| ![Homepage](screenshots/01-home.jpg) | ![Shop catalogue](screenshots/02-shop.jpg) |
+| ![Homepage](screenshots/home.png) | ![Shop catalogue](screenshots/shop.png) |
 
-| Product detail | Cart |
+| Product detail | About |
 | --- | --- |
-| ![Product detail](screenshots/03-product.jpg) | ![Cart](screenshots/04-cart.jpg) |
-
-| Checkout | About |
-| --- | --- |
-| ![Checkout](screenshots/04b-checkout.jpg) | ![About page](screenshots/05-about.jpg) |
-
-| Delivery & Returns | Contact |
-| --- | --- |
-| ![Delivery & Returns](screenshots/06-delivery-returns.jpg) | ![Contact](screenshots/07-contact.jpg) |
+| ![Product detail](screenshots/product.png) | ![About page](screenshots/about.png) |
 
 ### Accounts & dashboards
 
-| Customer Login | Customer Dashboard |
+| Sign in | Customer dashboard |
 | --- | --- |
-| ![Customer login](screenshots/08-customer-login.jpg) | ![Customer dashboard](screenshots/11-customer-dashboard.jpg) |
+| ![Sign in](screenshots/login.png) | ![Customer dashboard](screenshots/customer-dashboard.png) |
 
-| Order Tracking | Customer Reports |
+| Admin dashboard | Admin product management |
 | --- | --- |
-| ![Order tracking](screenshots/12-customer-order-tracking.jpg) | ![Customer reports](screenshots/14-customer-reports.jpg) |
-
-| Admin Dashboard | Admin Product Management |
-| --- | --- |
-| ![Admin dashboard](screenshots/15-admin-dashboard.jpg) | ![Admin products](screenshots/16-admin-products.jpg) |
-
-| Admin Orders | Admin Categories |
-| --- | --- |
-| ![Admin orders](screenshots/18-admin-orders.jpg) | ![Admin categories](screenshots/26-admin-categories.jpg) |
-
-| Vendor Dashboard | Vendor Products |
-| --- | --- |
-| ![Vendor dashboard](screenshots/21-vendor-dashboard.jpg) | ![Vendor products](screenshots/22-vendor-products.jpg) |
+| ![Admin dashboard](screenshots/admin-dashboard.png) | ![Admin products](screenshots/admin-products.png) |
 
 ---
 
@@ -303,3 +283,5 @@ Role checks are enforced server-side on every protected page.
 ---
 
 <p align="center"><strong>Redline Royale</strong> - pieces to wear on repeat.</p>
+
+
