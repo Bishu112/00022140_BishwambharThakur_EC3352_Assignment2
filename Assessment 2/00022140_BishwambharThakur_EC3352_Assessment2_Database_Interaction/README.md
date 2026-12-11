@@ -1,8 +1,16 @@
 ﻿# EC3352 Assessment 2 — Database Interaction
 **Redline Royale (B2C Fashion Store) — PHP + MySQL**
 
-**Student:** Bishwambhar Thakur (00022140)  
 **Course:** EC3352 Dynamic Web Programming
+
+## Group Members (Team)
+| S.N. | Student Name | Student ID |
+|---|---|---|
+| 1 | Bishwambhar Thakur | 00022140 |
+| 2 | Bipan Ghimire | 00022123 |
+| 3 | Shanta Thapa | 00022134 |
+| 4 | Manjushree Nepal | 00022128 |
+| 5 | Suresh Bista | 00022150 |
 
 ## Project Overview
 Redline Royale is a dynamic B2C fashion e-commerce website built with PHP and MySQL. It demonstrates database connection, CRUD operations (INSERT/SELECT/UPDATE/DELETE), PHP SESSION handling, role-based dashboards (Admin/Customer/Vendor), and linked functional pages.
@@ -88,3 +96,4 @@ Screenshots are in the `screenshots/` folder:
 ## Notes
 - GitHub Pages cannot run PHP/MySQL; run locally with XAMPP for full functionality.
 - The SQL dump includes seeded demo users, products, orders, and reviews.
+
