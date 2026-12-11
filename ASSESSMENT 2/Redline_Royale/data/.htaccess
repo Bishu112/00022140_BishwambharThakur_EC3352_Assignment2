@@ -1,0 +1,2 @@
+# Subscriber data must not be served directly.
+Require all denied

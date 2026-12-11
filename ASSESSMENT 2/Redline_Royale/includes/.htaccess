@@ -1,0 +1,3 @@
+# Configuration and PHP libraries must not be served directly.
+Options -Indexes
+Require all denied
