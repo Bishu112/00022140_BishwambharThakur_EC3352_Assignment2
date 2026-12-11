@@ -65,6 +65,7 @@ Screenshots are in the `screenshots/` folder:
 | Shop (product listing) | `screenshots/02-shop.jpg` |
 | Product detail | `screenshots/03-product.jpg` |
 | Cart | `screenshots/04-cart.jpg` |
+| Checkout | `screenshots/04b-checkout.jpg` |
 | About | `screenshots/05-about.jpg` |
 | Delivery & Returns | `screenshots/06-delivery-returns.jpg` |
 | Contact | `screenshots/07-contact.jpg` |
@@ -96,4 +97,6 @@ Screenshots are in the `screenshots/` folder:
 ## Notes
 - GitHub Pages cannot run PHP/MySQL; run locally with XAMPP for full functionality.
 - The SQL dump includes seeded demo users, products, orders, and reviews.
+
+
 
