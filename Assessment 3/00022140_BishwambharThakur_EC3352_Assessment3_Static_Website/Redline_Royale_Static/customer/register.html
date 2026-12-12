@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign up | Redline Royale</title>
+    <meta name="description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sign up | Redline Royale">
+  <meta property="og:description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261202-heritage-fixes-1">
+  <link rel="stylesheet" href="../assets/css/enhance.css?v=1796189938">
+  <link rel="stylesheet" href="../assets/css/static-demo.css">
+</head>
+<body class="signup-page">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="../index.html">Redline Royale<span class="brand-tag">Heritage menswear</span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav site-tools" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="store-nav" id="primary-nav" aria-label="Shop categories">
+    <a href="../shop-new.html">New In</a>
+    <a href="../shop.html">Clothing</a>
+    <a href="../shop-category-6.html">Shoes</a>
+    <a href="../shop-category-5.html">Accessories</a>
+  </nav>
+  <div class="header-tools" id="site-tools">
+    <form class="header-search" action="../shop.html" method="get" role="search">
+      <label class="sr-only" for="site-search">Search products</label>
+      <input id="site-search" type="search" name="q" value="" placeholder="Search products" aria-label="Search products">
+      <button class="sr-only" type="submit">Search</button>
+    </form>
+    <a class="header-bag" href="../cart.html" aria-label="Cart, 2 items">Bag <span class="cart-count">2</span></a>
+      <a class="header-account" href="../customer/login.html">Sign in</a>
+      <a class="header-cta" href="../vendor/register.html">Become a vendor</a>
+      </div>
+</header>
+<main class="wrap" id="main-content"><div class="page-kicker">SIGN UP</div>
+<h1 class="page-heading">Create your customer account</h1>
+<section class="auth-card signup-card" aria-labelledby="signup-heading">
+  <p class="auth-brand">JOIN THE COMMUNITY</p>
+  <h2 id="signup-heading">Create your customer account</h2>
+    <form class="auth-form signup-form" method="post" novalidate>
+    <input type="hidden" name="csrf" value="1f09bf66a11115598c3796e1514f1e003565357b1ed0126764174f62b0106ed4">
+    <input type="hidden" name="role" value="customer">
+    <div class="fields">
+      <div><label for="full-name">Full name</label><input id="full-name" name="full_name" placeholder="Enter full name" autocomplete="name" value="" required></div>
+      <div><label for="signup-email">Email address</label><input id="signup-email" type="email" name="email" placeholder="customer@redlineroyale.test" autocomplete="email" value="" required></div>
+      <div><label for="signup-password">Password</label><div class="password-control"><input id="signup-password" type="password" name="password" placeholder="Demo123!" minlength="8" autocomplete="new-password" required><button class="password-toggle" type="button" data-password-toggle aria-controls="signup-password" aria-pressed="false">Show</button></div></div>
+      <div><label for="password-confirm">Confirm password</label><div class="password-control"><input id="password-confirm" type="password" name="password_confirm" placeholder="Demo123!" minlength="8" autocomplete="new-password" required><button class="password-toggle" type="button" data-password-toggle aria-controls="password-confirm" aria-pressed="false">Show</button></div></div>
+    </div>
+    <button type="submit">Create account</button>
+    <p class="auth-link"><a href="../customer/login.html">Already registered? Sign in</a></p>
+  </form>
+  <p class="static-demo-note" role="status">Static prototype: real authentication and saved data need the PHP/database back end.</p>
+  <p class="vendor-note">Vendor? Register separately · <a href="../vendor/register.html">Become a Vendor</a></p>
+</section>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <p class="footer-copy">&copy; 2026 Redline Royale. All rights reserved.</p>
+  <p class="footer-disclaimer">Redline Royale is a fictitious business created for EC3352, a university course.</p>
+</footer>
+<script src="../assets/js/static-demo.js" defer></script>
+<script src="../assets/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Business profile | Redline Royale</title>
+    <meta name="description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Business profile | Redline Royale">
+  <meta property="og:description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261202-heritage-fixes-1">
+  <link rel="stylesheet" href="../assets/css/enhance.css?v=1796189938">
+  <link rel="stylesheet" href="../assets/css/static-demo.css">
+  <script src="../assets/js/vendor-auth.js"></script>
+</head>
+<body class="account-settings-page ws-vendor">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header workspace-header">
+  <a class="brand" href="../index.html">Redline Royale<span class="brand-tag">Heritage menswear</span></a>
+  <div class="workspace-header-actions"><span class="workspace-badge">Vendor portal</span><a href="../index.html">View shop</a><a class="workspace-signout" href="../index.html">Sign out</a></div>
+</header>
+<main class="dashboard-shell" id="main-content">
+<aside class="dashboard-sidebar" aria-label="Vendor navigation"><p class="portal-label">Vendor portal</p>
+  <nav><a href="../vendor/dashboard.html" class="" >Overview</a>
+    <a href="../vendor/products.html" class="" >My Products</a>
+    <a href="../vendor/orders.html" class="" >Orders</a>
+    <a href="../vendor/reports.html" class="" >Sales &amp; Reports</a>
+    <a href="../vendor/profile.html" class="is-active" aria-current="page">Business Profile</a></nav>
+  <a class="portal-logout" href="../index.html">Logout</a></aside>
+<div class="dashboard-content"><div class="dashboard-main">
+<div class="portal">
+  <header class="portal-head">
+    <div>
+      <p class="portal-kicker">Vendor portal / Business Profile</p>
+      <h1>Business profile</h1>
+      <p class="portal-sub">Keep your contact details, delivery defaults and style preferences current so every order feels personal.</p>
+    </div>
+    <div class="portal-head-actions">
+      <span class="portal-pill portal-pill--ok">Active</span>
+      <div class="portal-user"><span class="portal-avatar">RD</span><span><strong>Redline Demo Vendor</strong><small>#00001 &middot; Vendor</small></span></div>
+    </div>
+  </header>
+
+  <section class="portal-stats" aria-label="Account summary">
+    <article class="portal-stat portal-stat--feature">
+      <div class="portal-stat-top"><span>Business status</span><span class="portal-pill portal-pill--light">Active</span></div>
+      <strong>Redline Royale Demo</strong>
+      <small>Registered business name</small>
+    </article>
+          <article class="portal-stat"><div class="portal-stat-top"><span>Catalogue</span><span class="portal-pill">10 listed</span></div><strong>10</strong><small>Products in your store</small></article>
+      <article class="portal-stat"><div class="portal-stat-top"><span>Order lines</span><span class="portal-pill">Sold</span></div><strong>5</strong><small>Pieces sold to customers</small></article>
+        <article class="portal-stat"><div class="portal-stat-top"><span>Member since</span><span class="portal-pill">32 reviews</span></div><strong>Dec 2026</strong><small>With Redline Royale</small></article>
+  </section>
+
+  <div class="portal-grid">
+    <section class="portal-panel">
+      <header class="portal-panel-head"><div><p class="portal-kicker">Account settings</p><h2>Edit profile</h2></div><span class="portal-pill">Required details</span></header>
+      <form class="portal-form" method="post">
+        <input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+
+        <h2>Personal details</h2>
+        <div class="fields">
+          <div><label for="full-name">Owner name</label><input id="full-name" name="full_name" value="Redline Demo Vendor" maxlength="120" required></div>
+          <div><label for="email">Email address</label><input id="email" name="email" type="email" value="vendor@redlineroyale.test" maxlength="190" required></div>
+          <div><label for="phone">Phone number</label><input id="phone" name="phone" value="9800000000" maxlength="30" placeholder="98XXXXXXXX" required><small>Used for delivery and order updates.</small></div>
+        </div>
+
+        <h2>Delivery defaults</h2>
+        <div class="fields">
+          <div><label for="address">Street address</label><textarea id="address" name="address" maxlength="255" placeholder="House / flat, street, neighbourhood"></textarea></div>
+          <div><label for="city">City / municipality</label><input id="city" name="city" value="" maxlength="80" placeholder="Kathmandu"></div>
+          <div><label for="district">District</label><input id="district" name="district" value="" maxlength="80" placeholder="Kathmandu"></div>
+          <div><label for="postal-code">Postal code</label><input id="postal-code" name="postal_code" value="" maxlength="20" placeholder="44600"></div>
+        </div>
+
+        <h2>Style &amp; communication</h2>
+        <div class="fields">
+          <div>
+            <label for="preferred-size">Preferred size</label>
+            <input id="preferred-size" name="preferred_size" list="account-sizes" value="" maxlength="40" placeholder="M">
+            <datalist id="account-sizes"><option value="XS"><option value="S"><option value="M"><option value="L"><option value="XL"><option value="XXL"><option value="Custom"></datalist>
+          </div>
+          <div>
+            <label for="preferred-colour">Preferred colour</label>
+            <input id="preferred-colour" name="preferred_colour" list="account-colours" value="" maxlength="80" placeholder="Olive">
+            <datalist id="account-colours"><option value="Natural"><option value="Olive"><option value="Black"><option value="Ivory"><option value="Navy"><option value="Maroon"></datalist>
+          </div>
+        </div>
+        <label><input type="checkbox" name="updates_opt_in" value="1" ><span>Send me occasional collection updates and offers.</span></label>
+
+                <h2>Business details</h2>
+        <div class="fields">
+          <div><label for="business-name">Business name</label><input id="business-name" name="business_name" value="Redline Royale Demo" maxlength="160" required></div>
+          <div><label for="business-address">Business address</label><textarea id="business-address" name="business_address" maxlength="500" required>Kathmandu, Nepal</textarea></div>
+        </div>
+        
+        <p class="portal-action-links"><button type="submit">Save account settings</button><a class="button button-secondary" href="dashboard.html">Back to dashboard</a></p>
+      </form>
+    </section>
+
+    <section class="portal-panel">
+      <header class="portal-panel-head"><div><p class="portal-kicker">Profile snapshot</p><h2>Redline Demo Vendor</h2></div><span class="portal-pill portal-pill--ok">Active</span></header>
+      <div class="portal-user"><span class="portal-avatar">RD</span><span><strong>Redline Royale Demo</strong><small>Vendor partner &middot; Member #00001</small></span></div>
+      <p class="portal-mini-title">Contact</p>
+      <ul class="portal-mini-list">
+        <li><span>Owner</span><strong>Redline Demo Vendor</strong></li>
+        <li><span>Email</span><span>vendor@redlineroyale.test</span></li>
+        <li><span>Phone</span><span>9800000000</span></li>
+      </ul>
+      <p class="portal-mini-title">Neighbourhood</p>
+      <ul class="portal-mini-list">
+        <li><span>Address</span><span>Not set</span></li>
+      </ul>
+      <p class="portal-mini-title">Account</p>
+      <ul class="portal-mini-list">
+        <li><span>Role</span><span>Vendor partner</span></li>
+        <li><span>Member since</span><span>Dec 2026</span></li>
+        <li><span>Reviews</span><span>32</span></li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="portal-grid portal-grid--lower">
+    <section class="portal-panel">
+      <header class="portal-panel-head"><div><p class="portal-kicker">Preferences</p><h2>Saved preferences</h2></div></header>
+      <ul class="portal-mini-list">
+        <li><span>Preferred size</span><span>Not set</span></li>
+        <li><span>Preferred colour</span><span>Not set</span></li>
+        <li><span>Store updates</span><span>Not subscribed</span></li>
+      </ul>
+    </section>
+    <section class="portal-panel">
+      <header class="portal-panel-head"><div><p class="portal-kicker">Navigation</p><h2>Quick links</h2></div></header>
+      <div class="portal-action-links">
+        <a class="button button-secondary" href="dashboard.html">Vendor dashboard</a>
+                <a class="button button-secondary" href="../vendor/orders.html">Review orders</a>
+                <a class="button button-secondary" href="../index.html">Browse the collection</a>
+      </div>
+    </section>
+  </div>
+</div>
+</div></div></main>
+<footer class="site-footer" role="contentinfo">
+  <p class="footer-copy">&copy; 2026 Redline Royale. All rights reserved.</p>
+  <p class="footer-disclaimer">Redline Royale is a fictitious business created for EC3352, a university course.</p>
+</footer>
+<script src="../assets/js/static-demo.js" defer></script>
+<script src="../assets/js/app.js" defer></script>
+</body>
+</html>

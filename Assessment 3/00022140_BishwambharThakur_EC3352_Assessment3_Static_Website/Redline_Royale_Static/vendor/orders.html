@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vendor orders | Redline Royale</title>
+    <meta name="description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vendor orders">
+  <meta property="og:description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261202-heritage-fixes-1">
+  <link rel="stylesheet" href="../assets/css/enhance.css?v=1796189938">
+  <link rel="stylesheet" href="../assets/css/static-demo.css">
+  <script src="../assets/js/vendor-auth.js"></script>
+</head>
+<body class="ws-vendor">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header workspace-header">
+  <a class="brand" href="../index.html">Redline Royale<span class="brand-tag">Heritage menswear</span></a>
+  <div class="workspace-header-actions"><span class="workspace-badge">Vendor portal</span><a href="../index.html">View shop</a><a class="workspace-signout" href="../index.html">Sign out</a></div>
+</header>
+<main class="dashboard-shell" id="main-content">
+<aside class="dashboard-sidebar" aria-label="Vendor navigation"><p class="portal-label">Vendor portal</p>
+  <nav><a href="../vendor/dashboard.html" class="" >Overview</a>
+    <a href="../vendor/products.html" class="" >My Products</a>
+    <a href="../vendor/orders.html" class="is-active" aria-current="page">Orders</a>
+    <a href="../vendor/reports.html" class="" >Sales &amp; Reports</a>
+    <a href="../vendor/profile.html" class="" >Business Profile</a></nav>
+  <a class="portal-logout" href="../index.html">Logout</a></aside>
+<div class="dashboard-content"><div class="dashboard-main">
+<div class="portal">
+  <header class="portal-head">
+    <div>
+      <p class="portal-kicker">Vendor portal / Orders</p>
+      <h1>Customer orders</h1>
+      <p class="portal-sub">Accept order requests, update fulfilment status and review everything you have sold.</p>
+    </div>
+    <div class="portal-head-actions">
+      <a class="portal-bell" href="orders-new.html" aria-label="1 new order requests">1</a>
+      <div class="portal-user"><span class="portal-avatar">R</span><span><strong>Redline Demo Vendor</strong><small>Vendor</small></span></div>
+    </div>
+  </header>
+
+  <section class="portal-stats" aria-label="Order summary">
+    <article class="portal-stat portal-stat--feature"><div class="portal-stat-top"><span>Total orders</span><span class="portal-pill portal-pill--light">All time</span></div><strong>4</strong><small>Orders containing your products</small></article>
+    <article class="portal-stat"><div class="portal-stat-top"><span>New requests</span><span class="portal-pill portal-pill--warn">Needs action</span></div><strong>1</strong><small>Waiting for your acceptance</small></article>
+    <article class="portal-stat"><div class="portal-stat-top"><span>In progress</span></div><strong>1</strong><small>Accepted, ready or shipped</small></article>
+    <article class="portal-stat"><div class="portal-stat-top"><span>Delivered</span><span class="portal-pill portal-pill--ok">Complete</span></div><strong>1</strong><small>Successfully fulfilled</small></article>
+  </section>
+
+  <section class="portal-panel">
+    <header class="portal-panel-head"><div><p class="portal-kicker">Order management</p><h2>Order requests</h2></div><span class="portal-pill">4 shown</span></header>
+    <nav class="portal-tabs" aria-label="Filter orders">
+      <a class="is-selected" href="orders.html" aria-current="page">All</a><a class="" href="orders-new.html#orders">New</a><a class="" href="orders-in-progress.html#orders">In progress</a><a class="" href="orders-delivered.html#orders">Delivered</a><a class="" href="orders-cancelled.html#orders">Cancelled</a>    </nav>
+        <div class="portal-table-wrap" role="region" tabindex="0" aria-label="Scrollable data table"><table class="portal-table"><thead><tr><th scope="col">Order / Customer</th>
+        <th scope="col">Fulfilment</th>
+        <th scope="col">Status</th>
+        <th scope="col">Total</th>
+        <th scope="col">Update</th></tr></thead><tbody>
+            <tr>
+        <td><strong>AB-00003</strong> &middot; Redline Demo Customer<br><small>04 Dec 2026</small></td>
+        <td>Collection<br><small>Redline Demo Customer &middot; 9801234567<br>Jhamsikhel, Lalitpur</small></td>
+        <td><span class="portal-status portal-status--placed">Placed</span></td>
+        <td>Rs. 4,500.00</td>
+        <td><form method="post" class="portal-inline-form"><input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+        <input type="hidden" name="order_id" value="3"><select name="status" aria-label="Status for order #3"><option value="placed" selected disabled>Placed · awaiting vendor</option>
+        <option value="vendor accepted" >Vendor accepted</option>
+        <option value="ready for delivery" >Ready for delivery</option>
+        <option value="shipped" >Shipped</option>
+        <option value="delivered" >Delivered</option>
+        <option value="discarded" >Discarded</option></select><button>Save</button></form></td>
+      </tr>
+            <tr>
+        <td><strong>AB-00002</strong> &middot; Redline Demo Customer<br><small>29 Nov 2026</small></td>
+        <td>Delivery<br><small>Redline Demo Customer &middot; 9801234567<br>Jhamsikhel, Lalitpur</small></td>
+        <td><span class="portal-status portal-status--shipped">Shipped</span></td>
+        <td>Rs. 6,950.00</td>
+        <td><form method="post" class="portal-inline-form"><input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+        <input type="hidden" name="order_id" value="2"><select name="status" aria-label="Status for order #2"><option value="vendor accepted" >Vendor accepted</option>
+        <option value="ready for delivery" >Ready for delivery</option>
+        <option value="shipped" selected>Shipped</option>
+        <option value="delivered" >Delivered</option>
+        <option value="discarded" >Discarded</option></select><button>Save</button></form></td>
+      </tr>
+            <tr>
+        <td><strong>AB-00001</strong> &middot; Redline Demo Customer<br><small>20 Nov 2026</small></td>
+        <td>Delivery<br><small>Redline Demo Customer &middot; 9801234567<br>Jhamsikhel, Lalitpur</small></td>
+        <td><span class="portal-status portal-status--delivered">Delivered</span></td>
+        <td>Rs. 5,750.00</td>
+        <td><form method="post" class="portal-inline-form"><input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+        <input type="hidden" name="order_id" value="1"><select name="status" aria-label="Status for order #1"><option value="vendor accepted" >Vendor accepted</option>
+        <option value="ready for delivery" >Ready for delivery</option>
+        <option value="shipped" >Shipped</option>
+        <option value="delivered" selected>Delivered</option>
+        <option value="discarded" >Discarded</option></select><button>Save</button></form></td>
+      </tr>
+            <tr>
+        <td><strong>AB-00004</strong> &middot; Redline Demo Customer<br><small>13 Nov 2026</small></td>
+        <td>Delivery<br><small>Redline Demo Customer &middot; 9801234567<br>Jhamsikhel, Lalitpur</small></td>
+        <td><span class="portal-status portal-status--discarded">Discarded</span></td>
+        <td>Rs. 7,950.00</td>
+        <td><form method="post" class="portal-inline-form"><input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+        <input type="hidden" name="order_id" value="4"><select name="status" aria-label="Status for order #4"><option value="vendor accepted" >Vendor accepted</option>
+        <option value="ready for delivery" >Ready for delivery</option>
+        <option value="shipped" >Shipped</option>
+        <option value="delivered" >Delivered</option>
+        <option value="discarded" selected>Discarded</option></select><button>Save</button></form></td>
+      </tr>
+          </tbody></table></div>
+      </section>
+
+  <section class="portal-panel" id="orders">
+    <header class="portal-panel-head"><div><p class="portal-kicker">Fulfilment</p><h2>Sold items (order detail)</h2></div><span class="portal-pill">5 lines</span></header>
+        <div class="portal-table-wrap" role="region" tabindex="0" aria-label="Scrollable data table"><table class="portal-table"><thead><tr><th scope="col">Order</th>
+        <th scope="col">Product</th>
+        <th scope="col">Qty</th>
+        <th scope="col">Unit price</th>
+        <th scope="col">Line total</th>
+        <th scope="col">Date</th>
+        <th scope="col">Status</th></tr></thead><tbody>
+      <tr><td>AB-00003</td>
+      <td>Embroidered Waistcoat</td>
+      <td>1</td>
+      <td>Rs. 4,500.00</td>
+      <td>Rs. 4,500.00</td>
+      <td>04 Dec 2026</td>
+      <td><span class="portal-status portal-status--placed">Placed</span></td></tr>
+      <tr><td>AB-00002</td>
+      <td>Leather Oxford Shoes</td>
+      <td>1</td>
+      <td>Rs. 6,800.00</td>
+      <td>Rs. 6,800.00</td>
+      <td>29 Nov 2026</td>
+      <td><span class="portal-status portal-status--shipped">Shipped</span></td></tr>
+      <tr><td>AB-00001</td>
+      <td>Heritage Cotton Kurta</td>
+      <td>1</td>
+      <td>Rs. 3,200.00</td>
+      <td>Rs. 3,200.00</td>
+      <td>20 Nov 2026</td>
+      <td><span class="portal-status portal-status--delivered">Delivered</span></td></tr>
+      <tr><td>AB-00001</td>
+      <td>Dhaka Topi</td>
+      <td>2</td>
+      <td>Rs. 1,200.00</td>
+      <td>Rs. 2,400.00</td>
+      <td>20 Nov 2026</td>
+      <td><span class="portal-status portal-status--delivered">Delivered</span></td></tr>
+      <tr><td>AB-00004</td>
+      <td>Wool Blend Heritage Jacket</td>
+      <td>1</td>
+      <td>Rs. 7,800.00</td>
+      <td>Rs. 7,800.00</td>
+      <td>13 Nov 2026</td>
+      <td><span class="portal-status portal-status--discarded">Discarded</span></td></tr>    </tbody></table></div>
+      </section>
+</div>
+</div></div></main>
+<footer class="site-footer" role="contentinfo">
+  <p class="footer-copy">&copy; 2026 Redline Royale. All rights reserved.</p>
+  <p class="footer-disclaimer">Redline Royale is a fictitious business created for EC3352, a university course.</p>
+</footer>
+<script src="../assets/js/static-demo.js" defer></script>
+<script src="../assets/js/app.js" defer></script>
+</body>
+</html>

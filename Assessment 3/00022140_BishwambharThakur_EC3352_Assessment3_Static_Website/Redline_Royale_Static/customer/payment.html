@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Payment | Redline Royale</title>
+    <meta name="description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Payment | Redline Royale">
+  <meta property="og:description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261202-heritage-fixes-1">
+  <link rel="stylesheet" href="../assets/css/enhance.css?v=1796189938">
+  <link rel="stylesheet" href="../assets/css/static-demo.css">
+</head>
+<body class="payment-page">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="../index.html">Redline Royale<span class="brand-tag">Heritage menswear</span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav site-tools" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="store-nav" id="primary-nav" aria-label="Shop categories">
+    <a href="../shop-new.html">New In</a>
+    <a href="../shop.html">Clothing</a>
+    <a href="../shop-category-6.html">Shoes</a>
+    <a href="../shop-category-5.html">Accessories</a>
+  </nav>
+  <div class="header-tools" id="site-tools">
+    <form class="header-search" action="../shop.html" method="get" role="search">
+      <label class="sr-only" for="site-search">Search products</label>
+      <input id="site-search" type="search" name="q" value="" placeholder="Search products" aria-label="Search products">
+      <button class="sr-only" type="submit">Search</button>
+    </form>
+    <a class="header-bag" href="../cart.html" aria-label="Cart, 2 items">Bag <span class="cart-count">2</span></a>
+      <a class="header-account" href="../customer/dashboard.html">My orders</a>
+      <a class="header-signout" href="../index.html">Sign out</a>
+      </div>
+</header>
+<main class="wrap" id="main-content"><div class="checkout-head">
+  <p class="page-kicker">PAYMENT</p>
+  <h1 class="page-heading">Choose a payment method</h1>
+  <ol class="checkout-stepper" aria-label="Checkout progress"><li class="checkout-step is-done"><a href="../checkout.html"><span class="checkout-step-dot" aria-hidden="true">&#10003;</span><span class="checkout-step-label">Delivery</span></a></li>
+  <li class="checkout-step is-current" aria-current="step"><span class="checkout-step-dot" aria-hidden="true">2</span><span class="checkout-step-label">Payment</span></li>
+  <li class="checkout-step is-upcoming"><span class="checkout-step-dot" aria-hidden="true">3</span><span class="checkout-step-label">Review</span></li>
+  <li class="checkout-step is-upcoming"><span class="checkout-step-dot" aria-hidden="true">4</span><span class="checkout-step-label">Confirmation</span></li></ol></div>
+<div class="checkout-layout">
+  <form class="payment-card checkout-card" action="review.html" method="post">
+    <input type="hidden" name="csrf" value="7cd95497f1be7de40e2b7c6e6f028f6b5285134dfd1c01a671122c4b8dfbc0d9">
+    <h2>Payment method</h2>
+    <label class="payment-option is-selected">
+      <input type="radio" name="method" value="cod" checked>
+      <span class="payment-option-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v.01M18 14.5v.01"/></svg></span>
+      <span class="payment-option-body">
+        <strong>Cash on delivery</strong>
+        <small>Pay in cash when your order arrives at your door.</small>
+      </span>
+      <span class="payment-option-tick" aria-hidden="true">&#10003;</span>
+    </label>
+    <div class="payment-notice">No card details are requested or stored.</div>
+    <dl class="payment-recap">
+      <div><dt>Deliver to</dt><dd>Redline Demo Customer &middot; 9801234567<br><span class="muted">Jhamsikhel, Lalitpur, Lalitpur</span></dd></div>
+      <div><dt>Order total</dt><dd class="payment-total">Rs. 10,150.00</dd></div>
+    </dl>
+    <div class="checkout-actions">
+      <a class="checkout-back" href="../checkout.html">&larr; Edit delivery details</a>
+      <button type="submit">Continue to review</button>
+    </div>
+  </form>
+  <aside class="checkout-summary" aria-label="Order summary">
+    <h2>Order summary</h2>
+    <ul class="summary-items">
+            <li><span class="summary-thumb"><img src="../assets/images/products/kurta.png" alt="" loading="lazy" width="721" height="1000" decoding="async"><b>1</b></span><span class="summary-name"><strong>Heritage Cotton Kurta</strong><small>Natural / M</small></span><span class="summary-price">Rs. 3,200.00</span></li>
+            <li><span class="summary-thumb"><img src="../assets/images/products/leather-shoes.png" alt="" loading="lazy" width="1000" height="1000" decoding="async"><b>1</b></span><span class="summary-name"><strong>Leather Oxford Shoes</strong><small>Natural / M</small></span><span class="summary-price">Rs. 6,800.00</span></li>
+          </ul>
+    <p><span>Subtotal (2 items)</span><span>Rs. 10,000.00</span></p>
+    <p><span>Delivery</span><span>Rs. 150.00</span></p>
+    <p class="checkout-total"><strong>Total</strong><strong>Rs. 10,150.00</strong></p>
+  </aside>
+</div>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <p class="footer-copy">&copy; 2026 Redline Royale. All rights reserved.</p>
+  <p class="footer-disclaimer">Redline Royale is a fictitious business created for EC3352, a university course.</p>
+</footer>
+<script src="../assets/js/static-demo.js" defer></script>
+<script src="../assets/js/app.js" defer></script>
+</body>
+</html>

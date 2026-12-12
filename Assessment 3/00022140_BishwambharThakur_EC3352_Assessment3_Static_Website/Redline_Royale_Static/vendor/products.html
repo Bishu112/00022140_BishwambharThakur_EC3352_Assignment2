@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vendor product management | Redline Royale</title>
+    <meta name="description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vendor product management">
+  <meta property="og:description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261202-heritage-fixes-1">
+  <link rel="stylesheet" href="../assets/css/enhance.css?v=1796189938">
+  <link rel="stylesheet" href="../assets/css/static-demo.css">
+  <script src="../assets/js/vendor-auth.js"></script>
+</head>
+<body class="ws-vendor">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header workspace-header">
+  <a class="brand" href="../index.html">Redline Royale<span class="brand-tag">Heritage menswear</span></a>
+  <div class="workspace-header-actions"><span class="workspace-badge">Vendor portal</span><a href="../index.html">View shop</a><a class="workspace-signout" href="../index.html">Sign out</a></div>
+</header>
+<main class="dashboard-shell" id="main-content">
+<aside class="dashboard-sidebar" aria-label="Vendor navigation"><p class="portal-label">Vendor portal</p>
+  <nav><a href="../vendor/dashboard.html" class="" >Overview</a>
+    <a href="../vendor/products.html" class="is-active" aria-current="page">My Products</a>
+    <a href="../vendor/orders.html" class="" >Orders</a>
+    <a href="../vendor/reports.html" class="" >Sales &amp; Reports</a>
+    <a href="../vendor/profile.html" class="" >Business Profile</a></nav>
+  <a class="portal-logout" href="../index.html">Logout</a></aside>
+<div class="dashboard-content"><div class="dashboard-main">
+<div class="portal">
+  <header class="portal-head">
+    <div>
+      <p class="portal-kicker">Vendor portal / My Products</p>
+      <h1>Manage your catalogue</h1>
+      <p class="portal-sub">Add new items, update prices and stock, and keep your Redline Royale storefront current.</p>
+    </div>
+    <div class="portal-head-actions">
+      <span class="portal-pill">10 products</span>
+      <div class="portal-user"><span class="portal-avatar">R</span><span><strong>Redline Demo Vendor</strong><small>Vendor</small></span></div>
+    </div>
+  </header>
+
+  <section class="portal-stats" aria-label="Catalogue summary">
+    <article class="portal-stat portal-stat--feature"><div class="portal-stat-top"><span>Total products</span><span class="portal-pill portal-pill--light">Catalogue</span></div><strong>10</strong><small>Items in your store</small></article>
+    <article class="portal-stat"><div class="portal-stat-top"><span>Active</span><span class="portal-pill portal-pill--ok">Live</span></div><strong>10</strong><small>Visible to customers</small></article>
+    <article class="portal-stat"><div class="portal-stat-top"><span>Inactive</span></div><strong>0</strong><small>Hidden from the store</small></article>
+    <article class="portal-stat"><div class="portal-stat-top"><span>Low stock</span><span class="portal-pill portal-pill--warn">Restock</span></div><strong>2</strong><small>5 items or fewer</small></article>
+  </section>
+
+  
+  <details class="portal-panel portal-add" id="add-product" >
+    <summary class="button">+ Add product</summary>
+    <form class="portal-form" method="post" enctype="multipart/form-data">
+      <h2>Add a product</h2>
+      <input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+      <input type="hidden" name="action" value="save">
+      <div class="fields">
+        <div><label for="new-title">Product title</label><input id="new-title" name="title" required></div>
+        <div><label for="new-category">Category</label><select id="new-category" name="category_id" required><option value="5">Accessories</option>
+        <option value="3">Jackets</option>
+        <option value="1">Kurtas</option>
+        <option value="2">Shirts</option>
+        <option value="6">Shoes</option>
+        <option value="4">Waistcoats</option></select></div>
+        <div><label for="new-price">Price (Rs.)</label><input id="new-price" type="number" min="0" step="0.01" name="price" required></div>
+        <div><label for="new-stock">Stock</label><input id="new-stock" type="number" min="0" name="stock" required></div>
+        <div><label for="new-sizes">Sizes (comma-separated)</label><input id="new-sizes" name="sizes" value="S,M,L,XL" required></div>
+        <div><label for="new-colours">Colours (comma-separated)</label><input id="new-colours" name="colours" value="Natural,Olive,Black" required></div>
+      </div>
+      <label for="new-description">Description</label><textarea id="new-description" name="description" required></textarea>
+      <div class="fields">
+        <div><label for="new-product-image">Product image</label>
+          <input id="new-product-image" type="file" name="product_image" data-image-preview="new-product-preview" accept="image/jpeg,image/png,image/webp,image/gif">
+            <img id="new-product-preview" class="image-preview" alt="Selected product image preview" hidden decoding="async">
+            <small>Optional &middot; JPG, PNG, WEBP or GIF &middot; up to 5 MB</small></div>
+        <div><label for="new-status">Status</label><select id="new-status" name="status"><option value="active">Active</option>
+        <option value="inactive">Inactive</option></select></div>
+      </div>
+      <p><button>Add product</button></p>
+    </form>
+  </details>
+
+  <section class="portal-panel">
+    <header class="portal-panel-head"><div><p class="portal-kicker">Catalogue</p><h2>Product list</h2></div><span class="portal-pill">10 shown</span></header>
+    <div class="portal-toolbar">
+      <label class="workspace-search-label" for="product-search">Search by title or SKU</label>
+      <input id="product-search" class="workspace-search portal-search" type="search" placeholder="Search by title or SKU" data-product-search>
+      <nav class="portal-tabs" aria-label="Filter products">
+        <a class="is-selected" href="products.html#product-list" aria-current="page">All</a><a class="" href="products-active.html#product-list">Active</a><a class="" href="products-inactive.html#product-list">Inactive</a><a class="" href="products-low-stock.html#product-list">Low stock</a>      </nav>
+    </div>
+        <div class="portal-table-wrap" role="region" tabindex="0" aria-label="Scrollable data table"><table class="portal-table"><thead><tr><th scope="col">Product</th>
+        <th scope="col">Category</th>
+        <th scope="col">Price</th>
+        <th scope="col">Stock</th>
+        <th scope="col">Status</th>
+        <th scope="col">Actions</th></tr></thead><tbody>
+            <tr data-product-row>
+        <td><div class="portal-product-cell"><span class="portal-thumb"><img src="../assets/images/products/dhaka-topi.png" alt="Dhaka Topi" loading="lazy" width="902" height="600" decoding="async"></span><span><strong>Dhaka Topi</strong><small>SKU RR-0005</small></span></div></td>
+        <td>Accessories</td>
+        <td>Rs. 1,200.00</td>
+        <td><span class="">25</span></td>
+        <td><span class="portal-status portal-status--delivered">Active</span></td>
+        <td><div class="portal-action-links"><a href="../vendor/product-view-5.html">View</a><a href="../vendor/product-edit-5.html">Edit</a><form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+        <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="5"><button type="submit" class="text-button">Delete</button></form></div></td>
+      </tr>
+            <tr data-product-row>
+        <td><div class="portal-product-cell"><span class="portal-thumb"><img src="../assets/images/products/belt.png" alt="Handcrafted Leather Belt" loading="lazy" width="667" height="1000" decoding="async"></span><span><strong>Handcrafted Leather Belt</strong><small>SKU RR-0008</small></span></div></td>
+        <td>Accessories</td>
+        <td>Rs. 1,800.00</td>
+        <td><span class="">15</span></td>
+        <td><span class="portal-status portal-status--delivered">Active</span></td>
+        <td><div class="portal-action-links"><a href="../vendor/product-view-8.html">View</a><a href="../vendor/product-edit-8.html">Edit</a><form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+        <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="8"><button type="submit" class="text-button">Delete</button></form></div></td>
+      </tr>
+            <tr data-product-row>
+        <td><div class="portal-product-cell"><span class="portal-thumb"><img src="../assets/images/products/heritage-jacket.png" alt="Wool Blend Heritage Jacket" loading="lazy" width="800" height="1000" decoding="async"></span><span><strong>Wool Blend Heritage Jacket</strong><small>SKU RR-0002</small></span></div></td>
+        <td>Jackets</td>
+        <td>Rs. 7,800.00</td>
+        <td><span class="portal-stock-low">5</span></td>
+        <td><span class="portal-status portal-status--delivered">Active</span></td>
+        <td><div class="portal-action-links"><a href="../vendor/product-view-2.html">View</a><a href="../vendor/product-edit-2.html">Edit</a><form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+        <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="2"><button type="submit" class="text-button">Delete</button></form></div></td>
+      </tr>
+            <tr data-product-row>
+        <td><div class="portal-product-cell"><span class="portal-thumb"><img src="../assets/images/products/silk-blazer.png" alt="Silk Blend Blazer" loading="lazy" width="750" height="1000" decoding="async"></span><span><strong>Silk Blend Blazer</strong><small>SKU RR-0007</small></span></div></td>
+        <td>Jackets</td>
+        <td>Rs. 9,500.00</td>
+        <td><span class="portal-stock-low">4</span></td>
+        <td><span class="portal-status portal-status--delivered">Active</span></td>
+        <td><div class="portal-action-links"><a href="../vendor/product-view-7.html">View</a><a href="../vendor/product-edit-7.html">Edit</a><form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+        <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="7"><button type="submit" class="text-button">Delete</button></form></div></td>
+      </tr>
+            <tr data-product-row>
+        <td><div class="portal-product-cell"><span class="portal-thumb"><img src="../assets/images/products/kurta.png" alt="Heritage Cotton Kurta" loading="lazy" width="721" height="1000" decoding="async"></span><span><strong>Heritage Cotton Kurta</strong><small>SKU RR-0001</small></span></div></td>
+        <td>Kurtas</td>
+        <td>Rs. 3,200.00</td>
+        <td><span class="">12</span></td>
+        <td><span class="portal-status portal-status--delivered">Active</span></td>
+        <td><div class="portal-action-links"><a href="../vendor/product-view-1.html">View</a><a href="../vendor/product-edit-1.html">Edit</a><form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+        <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="1"><button type="submit" class="text-button">Delete</button></form></div></td>
+      </tr>
+            <tr data-product-row>
+        <td><div class="portal-product-cell"><span class="portal-thumb"><img src="../assets/images/products/linen-shirt.png" alt="Linen Summer Shirt" loading="lazy" width="667" height="1000" decoding="async"></span><span><strong>Linen Summer Shirt</strong><small>SKU RR-0003</small></span></div></td>
+        <td>Shirts</td>
+        <td>Rs. 2,800.00</td>
+        <td><span class="">15</span></td>
+        <td><span class="portal-status portal-status--delivered">Active</span></td>
+        <td><div class="portal-action-links"><a href="../vendor/product-view-3.html">View</a><a href="../vendor/product-edit-3.html">Edit</a><form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+        <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="3"><button type="submit" class="text-button">Delete</button></form></div></td>
+      </tr>
+            <tr data-product-row>
+        <td><div class="portal-product-cell"><span class="portal-thumb"><img src="../assets/images/products/nepali-dhaka-shirt.png" alt="Nepali Dhaka Shirt" loading="lazy" width="800" height="800" decoding="async"></span><span><strong>Nepali Dhaka Shirt</strong><small>SKU RR-0006</small></span></div></td>
+        <td>Shirts</td>
+        <td>Rs. 3,500.00</td>
+        <td><span class="">10</span></td>
+        <td><span class="portal-status portal-status--delivered">Active</span></td>
+        <td><div class="portal-action-links"><a href="../vendor/product-view-6.html">View</a><a href="../vendor/product-edit-6.html">Edit</a><form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+        <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="6"><button type="submit" class="text-button">Delete</button></form></div></td>
+      </tr>
+            <tr data-product-row>
+        <td><div class="portal-product-cell"><span class="portal-thumb"><img src="../assets/images/products/leather-shoes.png" alt="Leather Oxford Shoes" loading="lazy" width="1000" height="1000" decoding="async"></span><span><strong>Leather Oxford Shoes</strong><small>SKU RR-0009</small></span></div></td>
+        <td>Shoes</td>
+        <td>Rs. 6,800.00</td>
+        <td><span class="">6</span></td>
+        <td><span class="portal-status portal-status--delivered">Active</span></td>
+        <td><div class="portal-action-links"><a href="../vendor/product-view-9.html">View</a><a href="../vendor/product-edit-9.html">Edit</a><form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+        <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="9"><button type="submit" class="text-button">Delete</button></form></div></td>
+      </tr>
+            <tr data-product-row>
+        <td><div class="portal-product-cell"><span class="portal-thumb"><img src="../assets/images/products/sneakers.png" alt="Canvas Sneakers" loading="lazy" width="1000" height="667" decoding="async"></span><span><strong>Canvas Sneakers</strong><small>SKU RR-0010</small></span></div></td>
+        <td>Shoes</td>
+        <td>Rs. 3,200.00</td>
+        <td><span class="">14</span></td>
+        <td><span class="portal-status portal-status--delivered">Active</span></td>
+        <td><div class="portal-action-links"><a href="../vendor/product-view-10.html">View</a><a href="../vendor/product-edit-10.html">Edit</a><form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+        <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="10"><button type="submit" class="text-button">Delete</button></form></div></td>
+      </tr>
+            <tr data-product-row>
+        <td><div class="portal-product-cell"><span class="portal-thumb"><img src="../assets/images/products/waistcoat.png" alt="Embroidered Waistcoat" loading="lazy" width="750" height="1000" decoding="async"></span><span><strong>Embroidered Waistcoat</strong><small>SKU RR-0004</small></span></div></td>
+        <td>Waistcoats</td>
+        <td>Rs. 4,500.00</td>
+        <td><span class="">8</span></td>
+        <td><span class="portal-status portal-status--delivered">Active</span></td>
+        <td><div class="portal-action-links"><a href="../vendor/product-view-4.html">View</a><a href="../vendor/product-edit-4.html">Edit</a><form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="9664ee71cc3fe8e22427b963d5fa463d7c18cd1b17f716471ce3843d01a9083a">
+        <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="4"><button type="submit" class="text-button">Delete</button></form></div></td>
+      </tr>
+          </tbody></table></div>
+      </section>
+</div>
+</div></div></main>
+<footer class="site-footer" role="contentinfo">
+  <p class="footer-copy">&copy; 2026 Redline Royale. All rights reserved.</p>
+  <p class="footer-disclaimer">Redline Royale is a fictitious business created for EC3352, a university course.</p>
+</footer>
+<script src="../assets/js/static-demo.js" defer></script>
+<script src="../assets/js/app.js" defer></script>
+</body>
+</html>

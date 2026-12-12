@@ -1,0 +1,46 @@
+/* Static preview styles. Loaded by every page of the static HTML export;
+   contains only rules the PHP application does not need. */
+.static-demo-note {
+  margin: .75rem 0 0;
+  padding: .6rem .8rem;
+  border: 1px solid #d9c7a3;
+  border-radius: 8px;
+  background: #fbf6ea;
+  color: #5a4320;
+  font-size: .9rem;
+}
+
+/* Higher specificity than ".site-footer p { margin: 0 }" in style.css,
+   otherwise the auto margins below would be overridden and the text
+   would sit at the left instead of centred in the footer. */
+body .site-footer .footer-disclaimer {
+  margin: .4rem auto 0;
+  max-width: 75ch;
+  text-align: center;
+  font-size: .8rem;
+  line-height: 1.45;
+  opacity: .85;
+}
+
+@media (max-width: 640px) {
+  .footer-disclaimer {
+    font-size: .75rem;
+  }
+}
+
+/* Responsive fixes for the coursework static preview */
+body.thankyou-page .checkout-stepper {
+  max-width: 100%;
+}
+
+body.thankyou-page .checkout-step {
+  min-width: 0;
+  overflow: hidden;
+}
+
+body.thankyou-page .checkout-step-label {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

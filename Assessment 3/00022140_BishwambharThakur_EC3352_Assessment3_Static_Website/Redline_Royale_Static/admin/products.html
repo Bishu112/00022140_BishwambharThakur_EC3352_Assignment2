@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin product management | Redline Royale</title>
+    <meta name="description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Admin product management">
+  <meta property="og:description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261202-heritage-fixes-1">
+  <link rel="stylesheet" href="../assets/css/enhance.css?v=1796189938">
+  <link rel="stylesheet" href="../assets/css/static-demo.css">
+</head>
+<body class="admin-premium-page ws-admin">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header workspace-header">
+  <a class="brand" href="../index.html">Redline Royale<span class="brand-tag">Heritage menswear</span></a>
+  <div class="workspace-header-actions"><span class="workspace-badge">Admin control panel</span><a href="../index.html">View shop</a><a class="workspace-signout" href="../index.html">Sign out</a></div>
+</header>
+<main class="dashboard-shell" id="main-content">
+<aside class="dashboard-sidebar" aria-label="Admin navigation"><p class="portal-label">Admin control panel</p>
+  <nav><a href="../admin/dashboard.html" class="" >Dashboard</a>
+    <a href="../admin/products.html" class="is-active" aria-current="page">Product Management</a>
+    <a href="../admin/orders.html" class="" >Order Management</a>
+    <a href="../admin/vendors.html" class="" >Vendor Management</a>
+    <a href="../admin/customers.html" class="" >Customers</a>
+    <a href="../admin/reports.html" class="" >Reports</a>
+    <a href="../admin/settings.html" class="" >Business Profile &amp; Settings</a></nav>
+  <a class="portal-logout" href="../index.html">Logout</a></aside>
+<div class="dashboard-content"><div class="dashboard-main">
+<section class="admin-premium-hero">
+  <div>
+    <p class="admin-premium-kicker">Redline Royale · Administration</p>
+    <h1>Product management</h1>
+    <p>Review and manage catalogue details, stock, availability and product status.</p>
+  </div>
+  <div class="admin-premium-monogram" aria-hidden="true"><span>RR</span><small>Atelier</small></div>
+</section>
+
+<div class="admin-premium-stats" aria-label="Catalogue summary">
+  <article class="admin-premium-stat"><span>Catalogue pieces</span><strong>10</strong><small>Total products</small></article>
+  <article class="admin-premium-stat"><span>Live pieces</span><strong>10</strong><small>Active listings</small></article>
+  <article class="admin-premium-stat"><span>Low stock</span><strong>2</strong><small>5 units or fewer</small></article>
+  <article class="admin-premium-stat"><span>Vendor partners</span><strong>2</strong><small>Connected makers</small></article>
+</div>
+
+<details class="workspace-add-product admin-premium-add" id="add-product">
+  <summary class="button admin-premium-add-button">+ Add a new piece</summary>
+  <form class="panel product-form" method="post" enctype="multipart/form-data">
+    <h2>New catalogue piece</h2>
+    <input type="hidden" name="csrf" value="395686114afd4a74395f7d684321921f562c6fb87e0789ed77f3038ddbf1baed">
+    <input type="hidden" name="action" value="save">
+    <div class="fields">
+      <div><label for="admin-new-vendor">Vendor</label><select id="admin-new-vendor" name="vendor_id" required><option value="36">Himalayan Threads</option>
+      <option value="1">Redline Royale Demo</option></select></div>
+      <div><label for="admin-new-title">Product title</label><input id="admin-new-title" name="title" required></div>
+      <div><label for="admin-new-category">Category</label><select id="admin-new-category" name="category_id" required><option value="5">Accessories</option>
+      <option value="3">Jackets</option>
+      <option value="1">Kurtas</option>
+      <option value="2">Shirts</option>
+      <option value="6">Shoes</option>
+      <option value="4">Waistcoats</option></select></div>
+      <div><label for="admin-new-price">Price (Rs.)</label><input id="admin-new-price" type="number" min="0" step="0.01" name="price" required></div>
+      <div><label for="admin-new-stock">Stock</label><input id="admin-new-stock" type="number" min="0" name="stock" required></div>
+      <div><label for="admin-new-sizes">Sizes (comma-separated)</label><input id="admin-new-sizes" name="sizes" value="S,M,L,XL" required></div>
+      <div><label for="admin-new-colours">Colours (comma-separated)</label><input id="admin-new-colours" name="colours" value="Natural,Olive,Black" required></div>
+      <div><label for="admin-new-image">Product image</label>
+        <input id="admin-new-image" type="file" name="product_image" data-image-preview="admin-new-preview" accept="image/jpeg,image/png,image/webp,image/gif">
+          <img id="admin-new-preview" class="image-preview" alt="Selected product image preview" hidden decoding="async">
+          <small>Optional · JPG, PNG, WEBP or GIF · up to 5 MB</small></div>
+      <div><label for="admin-new-status">Status</label><select id="admin-new-status" name="status"><option value="active">Active</option>
+      <option value="inactive">Inactive</option></select></div>
+    </div>
+    <label for="admin-new-description">Description</label><textarea id="admin-new-description" name="description" required></textarea>
+    <p><button>Add product</button></p>
+  </form>
+</details>
+
+<section class="admin-premium-collection">
+  <div class="admin-premium-collection-head">
+    <div>
+      <p class="admin-premium-kicker">The collection</p>
+      <h2>All products <span class="admin-premium-count">10</span></h2>
+    </div>
+          <div class="admin-premium-search">
+        <label class="workspace-search-label" for="admin-product-search">Search products</label>
+        <input id="admin-product-search" class="workspace-search" type="search" placeholder="Search by title, category, vendor or SKU" data-product-search>
+      </div>
+      </div>
+
+      <div class="table-scroll workspace-product-table admin-product-table admin-premium-table" role="region" aria-label="Product catalogue" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">Product</th>
+        <th scope="col">Category</th>
+        <th scope="col">Vendor</th>
+        <th scope="col">Price</th>
+        <th scope="col">Stock</th>
+        <th scope="col">Status</th>
+        <th scope="col">Actions</th></tr></thead>
+        <tbody>
+                  <tr data-product-row>
+            <td>
+              <div class="admin-premium-thumb">
+                <img src="../assets/images/products/dhaka-topi.png" alt="Dhaka Topi" width="902" height="600" decoding="async">
+                <div><strong>Dhaka Topi</strong><small>Product #5</small></div>
+              </div>
+            </td>
+            <td><span class="admin-premium-tag">Accessories</span></td>
+            <td><span class="admin-premium-tag">Redline Royale Demo</span></td>
+            <td><span class="admin-premium-price">Rs. 1,200.00</span></td>
+            <td>
+              <div class="admin-premium-stock ">
+                <strong>25</strong>
+                <small>Available units</small>
+              </div>
+            </td>
+            <td><span class="admin-premium-status is-active">Active</span></td>
+            <td>
+              <div class="admin-premium-actions">
+                <a class="admin-premium-action" href="../admin/product-view-5.html" aria-label="View product: Dhaka Topi">View</a>
+                <a class="admin-premium-action" href="../admin/product-edit-5.html" aria-label="Edit product: Dhaka Topi">Edit</a>
+                <form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="395686114afd4a74395f7d684321921f562c6fb87e0789ed77f3038ddbf1baed">
+                <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="5"><button type="submit" class="text-button">Delete</button></form>
+              </div>
+            </td>
+          </tr>
+                  <tr data-product-row>
+            <td>
+              <div class="admin-premium-thumb">
+                <img src="../assets/images/products/belt.png" alt="Handcrafted Leather Belt" width="667" height="1000" decoding="async">
+                <div><strong>Handcrafted Leather Belt</strong><small>Product #8</small></div>
+              </div>
+            </td>
+            <td><span class="admin-premium-tag">Accessories</span></td>
+            <td><span class="admin-premium-tag">Redline Royale Demo</span></td>
+            <td><span class="admin-premium-price">Rs. 1,800.00</span></td>
+            <td>
+              <div class="admin-premium-stock ">
+                <strong>15</strong>
+                <small>Available units</small>
+              </div>
+            </td>
+            <td><span class="admin-premium-status is-active">Active</span></td>
+            <td>
+              <div class="admin-premium-actions">
+                <a class="admin-premium-action" href="../admin/product-view-8.html" aria-label="View product: Handcrafted Leather Belt">View</a>
+                <a class="admin-premium-action" href="../admin/product-edit-8.html" aria-label="Edit product: Handcrafted Leather Belt">Edit</a>
+                <form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="395686114afd4a74395f7d684321921f562c6fb87e0789ed77f3038ddbf1baed">
+                <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="8"><button type="submit" class="text-button">Delete</button></form>
+              </div>
+            </td>
+          </tr>
+                  <tr data-product-row>
+            <td>
+              <div class="admin-premium-thumb">
+                <img src="../assets/images/products/heritage-jacket.png" alt="Wool Blend Heritage Jacket" width="800" height="1000" decoding="async">
+                <div><strong>Wool Blend Heritage Jacket</strong><small>Product #2</small></div>
+              </div>
+            </td>
+            <td><span class="admin-premium-tag">Jackets</span></td>
+            <td><span class="admin-premium-tag">Redline Royale Demo</span></td>
+            <td><span class="admin-premium-price">Rs. 7,800.00</span></td>
+            <td>
+              <div class="admin-premium-stock is-low">
+                <strong>5</strong>
+                <small>Low stock</small>
+              </div>
+            </td>
+            <td><span class="admin-premium-status is-active">Active</span></td>
+            <td>
+              <div class="admin-premium-actions">
+                <a class="admin-premium-action" href="../admin/product-view-2.html" aria-label="View product: Wool Blend Heritage Jacket">View</a>
+                <a class="admin-premium-action" href="../admin/product-edit-2.html" aria-label="Edit product: Wool Blend Heritage Jacket">Edit</a>
+                <form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="395686114afd4a74395f7d684321921f562c6fb87e0789ed77f3038ddbf1baed">
+                <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="2"><button type="submit" class="text-button">Delete</button></form>
+              </div>
+            </td>
+          </tr>
+                  <tr data-product-row>
+            <td>
+              <div class="admin-premium-thumb">
+                <img src="../assets/images/products/silk-blazer.png" alt="Silk Blend Blazer" width="750" height="1000" decoding="async">
+                <div><strong>Silk Blend Blazer</strong><small>Product #7</small></div>
+              </div>
+            </td>
+            <td><span class="admin-premium-tag">Jackets</span></td>
+            <td><span class="admin-premium-tag">Redline Royale Demo</span></td>
+            <td><span class="admin-premium-price">Rs. 9,500.00</span></td>
+            <td>
+              <div class="admin-premium-stock is-low">
+                <strong>4</strong>
+                <small>Low stock</small>
+              </div>
+            </td>
+            <td><span class="admin-premium-status is-active">Active</span></td>
+            <td>
+              <div class="admin-premium-actions">
+                <a class="admin-premium-action" href="../admin/product-view-7.html" aria-label="View product: Silk Blend Blazer">View</a>
+                <a class="admin-premium-action" href="../admin/product-edit-7.html" aria-label="Edit product: Silk Blend Blazer">Edit</a>
+                <form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="395686114afd4a74395f7d684321921f562c6fb87e0789ed77f3038ddbf1baed">
+                <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="7"><button type="submit" class="text-button">Delete</button></form>
+              </div>
+            </td>
+          </tr>
+                  <tr data-product-row>
+            <td>
+              <div class="admin-premium-thumb">
+                <img src="../assets/images/products/kurta.png" alt="Heritage Cotton Kurta" width="721" height="1000" decoding="async">
+                <div><strong>Heritage Cotton Kurta</strong><small>Product #1</small></div>
+              </div>
+            </td>
+            <td><span class="admin-premium-tag">Kurtas</span></td>
+            <td><span class="admin-premium-tag">Redline Royale Demo</span></td>
+            <td><span class="admin-premium-price">Rs. 3,200.00</span></td>
+            <td>
+              <div class="admin-premium-stock ">
+                <strong>12</strong>
+                <small>Available units</small>
+              </div>
+            </td>
+            <td><span class="admin-premium-status is-active">Active</span></td>
+            <td>
+              <div class="admin-premium-actions">
+                <a class="admin-premium-action" href="../admin/product-view-1.html" aria-label="View product: Heritage Cotton Kurta">View</a>
+                <a class="admin-premium-action" href="../admin/product-edit-1.html" aria-label="Edit product: Heritage Cotton Kurta">Edit</a>
+                <form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="395686114afd4a74395f7d684321921f562c6fb87e0789ed77f3038ddbf1baed">
+                <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="1"><button type="submit" class="text-button">Delete</button></form>
+              </div>
+            </td>
+          </tr>
+                  <tr data-product-row>
+            <td>
+              <div class="admin-premium-thumb">
+                <img src="../assets/images/products/linen-shirt.png" alt="Linen Summer Shirt" width="667" height="1000" decoding="async">
+                <div><strong>Linen Summer Shirt</strong><small>Product #3</small></div>
+              </div>
+            </td>
+            <td><span class="admin-premium-tag">Shirts</span></td>
+            <td><span class="admin-premium-tag">Redline Royale Demo</span></td>
+            <td><span class="admin-premium-price">Rs. 2,800.00</span></td>
+            <td>
+              <div class="admin-premium-stock ">
+                <strong>15</strong>
+                <small>Available units</small>
+              </div>
+            </td>
+            <td><span class="admin-premium-status is-active">Active</span></td>
+            <td>
+              <div class="admin-premium-actions">
+                <a class="admin-premium-action" href="../admin/product-view-3.html" aria-label="View product: Linen Summer Shirt">View</a>
+                <a class="admin-premium-action" href="../admin/product-edit-3.html" aria-label="Edit product: Linen Summer Shirt">Edit</a>
+                <form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="395686114afd4a74395f7d684321921f562c6fb87e0789ed77f3038ddbf1baed">
+                <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="3"><button type="submit" class="text-button">Delete</button></form>
+              </div>
+            </td>
+          </tr>
+                  <tr data-product-row>
+            <td>
+              <div class="admin-premium-thumb">
+                <img src="../assets/images/products/nepali-dhaka-shirt.png" alt="Nepali Dhaka Shirt" width="800" height="800" decoding="async">
+                <div><strong>Nepali Dhaka Shirt</strong><small>Product #6</small></div>
+              </div>
+            </td>
+            <td><span class="admin-premium-tag">Shirts</span></td>
+            <td><span class="admin-premium-tag">Redline Royale Demo</span></td>
+            <td><span class="admin-premium-price">Rs. 3,500.00</span></td>
+            <td>
+              <div class="admin-premium-stock ">
+                <strong>10</strong>
+                <small>Available units</small>
+              </div>
+            </td>
+            <td><span class="admin-premium-status is-active">Active</span></td>
+            <td>
+              <div class="admin-premium-actions">
+                <a class="admin-premium-action" href="../admin/product-view-6.html" aria-label="View product: Nepali Dhaka Shirt">View</a>
+                <a class="admin-premium-action" href="../admin/product-edit-6.html" aria-label="Edit product: Nepali Dhaka Shirt">Edit</a>
+                <form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="395686114afd4a74395f7d684321921f562c6fb87e0789ed77f3038ddbf1baed">
+                <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="6"><button type="submit" class="text-button">Delete</button></form>
+              </div>
+            </td>
+          </tr>
+                  <tr data-product-row>
+            <td>
+              <div class="admin-premium-thumb">
+                <img src="../assets/images/products/leather-shoes.png" alt="Leather Oxford Shoes" width="1000" height="1000" decoding="async">
+                <div><strong>Leather Oxford Shoes</strong><small>Product #9</small></div>
+              </div>
+            </td>
+            <td><span class="admin-premium-tag">Shoes</span></td>
+            <td><span class="admin-premium-tag">Redline Royale Demo</span></td>
+            <td><span class="admin-premium-price">Rs. 6,800.00</span></td>
+            <td>
+              <div class="admin-premium-stock ">
+                <strong>6</strong>
+                <small>Available units</small>
+              </div>
+            </td>
+            <td><span class="admin-premium-status is-active">Active</span></td>
+            <td>
+              <div class="admin-premium-actions">
+                <a class="admin-premium-action" href="../admin/product-view-9.html" aria-label="View product: Leather Oxford Shoes">View</a>
+                <a class="admin-premium-action" href="../admin/product-edit-9.html" aria-label="Edit product: Leather Oxford Shoes">Edit</a>
+                <form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="395686114afd4a74395f7d684321921f562c6fb87e0789ed77f3038ddbf1baed">
+                <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="9"><button type="submit" class="text-button">Delete</button></form>
+              </div>
+            </td>
+          </tr>
+                  <tr data-product-row>
+            <td>
+              <div class="admin-premium-thumb">
+                <img src="../assets/images/products/sneakers.png" alt="Canvas Sneakers" width="1000" height="667" decoding="async">
+                <div><strong>Canvas Sneakers</strong><small>Product #10</small></div>
+              </div>
+            </td>
+            <td><span class="admin-premium-tag">Shoes</span></td>
+            <td><span class="admin-premium-tag">Redline Royale Demo</span></td>
+            <td><span class="admin-premium-price">Rs. 3,200.00</span></td>
+            <td>
+              <div class="admin-premium-stock ">
+                <strong>14</strong>
+                <small>Available units</small>
+              </div>
+            </td>
+            <td><span class="admin-premium-status is-active">Active</span></td>
+            <td>
+              <div class="admin-premium-actions">
+                <a class="admin-premium-action" href="../admin/product-view-10.html" aria-label="View product: Canvas Sneakers">View</a>
+                <a class="admin-premium-action" href="../admin/product-edit-10.html" aria-label="Edit product: Canvas Sneakers">Edit</a>
+                <form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="395686114afd4a74395f7d684321921f562c6fb87e0789ed77f3038ddbf1baed">
+                <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="10"><button type="submit" class="text-button">Delete</button></form>
+              </div>
+            </td>
+          </tr>
+                  <tr data-product-row>
+            <td>
+              <div class="admin-premium-thumb">
+                <img src="../assets/images/products/waistcoat.png" alt="Embroidered Waistcoat" width="750" height="1000" decoding="async">
+                <div><strong>Embroidered Waistcoat</strong><small>Product #4</small></div>
+              </div>
+            </td>
+            <td><span class="admin-premium-tag">Waistcoats</span></td>
+            <td><span class="admin-premium-tag">Redline Royale Demo</span></td>
+            <td><span class="admin-premium-price">Rs. 4,500.00</span></td>
+            <td>
+              <div class="admin-premium-stock ">
+                <strong>8</strong>
+                <small>Available units</small>
+              </div>
+            </td>
+            <td><span class="admin-premium-status is-active">Active</span></td>
+            <td>
+              <div class="admin-premium-actions">
+                <a class="admin-premium-action" href="../admin/product-view-4.html" aria-label="View product: Embroidered Waistcoat">View</a>
+                <a class="admin-premium-action" href="../admin/product-edit-4.html" aria-label="Edit product: Embroidered Waistcoat">Edit</a>
+                <form method="post" class="portal-inline-form" data-confirm="Delete this product? Historical orders will be kept."><input type="hidden" name="csrf" value="395686114afd4a74395f7d684321921f562c6fb87e0789ed77f3038ddbf1baed">
+                <input type="hidden" name="action" value="delete"><input type="hidden" name="product_id" value="4"><button type="submit" class="text-button">Delete</button></form>
+              </div>
+            </td>
+          </tr>
+                </tbody>
+      </table>
+    </div>
+  </section>
+</div></div></main>
+<footer class="site-footer" role="contentinfo">
+  <p class="footer-copy">&copy; 2026 Redline Royale. All rights reserved.</p>
+  <p class="footer-disclaimer">Redline Royale is a fictitious business created for EC3352, a university course.</p>
+</footer>
+<script src="../assets/js/static-demo.js" defer></script>
+<script src="../assets/js/app.js" defer></script>
+</body>
+</html>

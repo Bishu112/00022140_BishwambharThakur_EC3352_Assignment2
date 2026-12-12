@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Edit Dhaka Topi | Admin products | Redline Royale</title>
+    <meta name="description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Edit Dhaka Topi | Admin products">
+  <meta property="og:description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261202-heritage-fixes-1">
+  <link rel="stylesheet" href="../assets/css/enhance.css?v=1796189938">
+  <link rel="stylesheet" href="../assets/css/static-demo.css">
+</head>
+<body class="admin-premium-page ws-admin">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header workspace-header">
+  <a class="brand" href="../index.html">Redline Royale<span class="brand-tag">Heritage menswear</span></a>
+  <div class="workspace-header-actions"><span class="workspace-badge">Admin control panel</span><a href="../index.html">View shop</a><a class="workspace-signout" href="../index.html">Sign out</a></div>
+</header>
+<main class="dashboard-shell" id="main-content">
+<aside class="dashboard-sidebar" aria-label="Admin navigation"><p class="portal-label">Admin control panel</p>
+  <nav><a href="../admin/dashboard.html" class="" >Dashboard</a>
+    <a href="../admin/products.html" class="is-active" aria-current="page">Product Management</a>
+    <a href="../admin/orders.html" class="" >Order Management</a>
+    <a href="../admin/vendors.html" class="" >Vendor Management</a>
+    <a href="../admin/customers.html" class="" >Customers</a>
+    <a href="../admin/reports.html" class="" >Reports</a>
+    <a href="../admin/settings.html" class="" >Business Profile &amp; Settings</a></nav>
+  <a class="portal-logout" href="../index.html">Logout</a></aside>
+<div class="dashboard-content"><div class="dashboard-main">
+<section class="admin-premium-hero admin-premium-hero--compact">
+  <div>
+    <p class="admin-premium-kicker">Redline Royale · Atelier edit</p>
+    <h1>Edit one product</h1>
+    <p>Refine this piece with care. Only the selected product is opened for editing.</p>
+  </div>
+  <a class="admin-premium-back" href="../admin/products.html">← Back to catalogue</a>
+</section>
+
+<form class="panel product-form product-edit admin-product-edit admin-premium-edit-form" action="../admin/products.html" method="post" enctype="multipart/form-data">
+  <input type="hidden" name="csrf" value="395686114afd4a74395f7d684321921f562c6fb87e0789ed77f3038ddbf1baed">
+  <input type="hidden" name="action" value="save">
+  <input type="hidden" name="product_id" value="5">
+  <div class="admin-premium-edit-grid">
+    <aside class="admin-premium-edit-preview">
+      <p class="admin-premium-kicker">Selected piece</p>
+      <img class="admin-product-image" src="../assets/images/products/dhaka-topi.png" alt="Dhaka Topi" width="902" height="600" decoding="async">
+      <h2>Dhaka Topi</h2>
+      <p class="price">Rs. 1,200.00</p>
+      <small>Accessories · Piece No. 5</small>
+      <a href="../admin/product-view-5.html">View full details →</a>
+    </aside>
+
+    <div class="admin-premium-edit-fields">
+      <div class="admin-premium-section-heading"><span>01</span><h2>Catalogue details</h2></div>
+      <div class="fields">
+        <div><label for="admin-edit-vendor">Vendor</label><select id="admin-edit-vendor" name="vendor_id" required><option value="36" >Himalayan Threads</option>
+        <option value="1" selected>Redline Royale Demo</option></select></div>
+        <div><label for="admin-edit-title">Title</label><input id="admin-edit-title" name="title" value="Dhaka Topi" required></div>
+        <div><label for="admin-edit-category">Category</label><select id="admin-edit-category" name="category_id" required><option value="5" selected>Accessories</option>
+        <option value="3" >Jackets</option>
+        <option value="1" >Kurtas</option>
+        <option value="2" >Shirts</option>
+        <option value="6" >Shoes</option>
+        <option value="4" >Waistcoats</option></select></div>
+        <div><label for="admin-edit-price">Price (Rs.)</label><input id="admin-edit-price" type="number" min="0" step="0.01" name="price" value="1200.00" required></div>
+        <div><label for="admin-edit-stock">Stock</label><input id="admin-edit-stock" type="number" min="0" name="stock" value="25" required></div>
+        <div><label for="admin-edit-sizes">Sizes (comma-separated)</label><input id="admin-edit-sizes" name="sizes" value="S,M,L,XL" required></div>
+        <div><label for="admin-edit-colours">Colours (comma-separated)</label><input id="admin-edit-colours" name="colours" value="Natural,Olive,Black" required></div>
+      </div>
+
+      <div class="admin-premium-section-heading"><span>02</span><h2>Story & presentation</h2></div>
+      <label for="admin-edit-description">Description</label><textarea id="admin-edit-description" name="description" required>A traditional Nepali woven cap in colourful Dhaka pattern.</textarea>
+      <div class="fields">
+        <div><label for="admin-edit-image">Replace image</label>
+          <input id="admin-edit-image" type="file" name="product_image" data-image-preview="admin-edit-preview" accept="image/jpeg,image/png,image/webp,image/gif">
+            <img id="admin-edit-preview" class="image-preview" src="../assets/images/products/dhaka-topi.png" alt="Current Dhaka Topi image preview" width="902" height="600" decoding="async">
+            <small>Leave blank to keep the current image.</small></div>
+        <div><label for="admin-edit-status">Status</label><select id="admin-edit-status" name="status"><option value="active" selected>Active</option>
+        <option value="inactive" >Inactive</option></select></div>
+      </div>
+
+      <p class="admin-premium-form-actions">
+        <button type="submit">Save changes</button>
+        <a class="button button-secondary" href="../admin/products.html">Cancel</a>
+      </p>
+    </div>
+  </div>
+</form>
+</div></div></main>
+<footer class="site-footer" role="contentinfo">
+  <p class="footer-copy">&copy; 2026 Redline Royale. All rights reserved.</p>
+  <p class="footer-disclaimer">Redline Royale is a fictitious business created for EC3352, a university course.</p>
+</footer>
+<script src="../assets/js/static-demo.js" defer></script>
+<script src="../assets/js/app.js" defer></script>
+</body>
+</html>

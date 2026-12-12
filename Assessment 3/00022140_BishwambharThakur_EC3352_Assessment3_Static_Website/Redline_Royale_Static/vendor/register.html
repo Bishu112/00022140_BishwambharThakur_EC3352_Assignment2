@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Become a Vendor | Redline Royale</title>
+    <meta name="description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Become a Vendor | Redline Royale">
+  <meta property="og:description" content="Redline Royale — heritage menswear and apparel from independent Nepali makers. Browse, shop and track orders with cash on delivery.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261202-heritage-fixes-1">
+  <link rel="stylesheet" href="../assets/css/enhance.css?v=1796189938">
+  <link rel="stylesheet" href="../assets/css/static-demo.css">
+  <script src="../assets/js/vendor-auth.js"></script>
+</head>
+<body class="signup-page">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="../index.html">Redline Royale<span class="brand-tag">Heritage menswear</span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav site-tools" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="store-nav" id="primary-nav" aria-label="Shop categories">
+    <a href="../shop-new.html">New In</a>
+    <a href="../shop.html">Clothing</a>
+    <a href="../shop-category-6.html">Shoes</a>
+    <a href="../shop-category-5.html">Accessories</a>
+  </nav>
+  <div class="header-tools" id="site-tools">
+    <form class="header-search" action="../shop.html" method="get" role="search">
+      <label class="sr-only" for="site-search">Search products</label>
+      <input id="site-search" type="search" name="q" value="" placeholder="Search products" aria-label="Search products">
+      <button class="sr-only" type="submit">Search</button>
+    </form>
+    <a class="header-bag" href="../cart.html" aria-label="Cart, 2 items">Bag <span class="cart-count">2</span></a>
+      <a class="header-account" href="../customer/login.html">Sign in</a>
+      <a class="header-cta" href="../vendor/register.html">Become a vendor</a>
+      </div>
+</header>
+<main class="wrap" id="main-content"><div class="page-kicker">VENDOR SIGN UP</div>
+<h1 class="page-heading">Create your vendor account</h1>
+<section class="auth-card signup-card" aria-labelledby="vendor-signup-heading">
+  <p class="auth-brand">JOIN THE REDLINE ROYALE MARKETPLACE</p>
+  <h2 id="vendor-signup-heading">Register your business</h2>
+    <form class="auth-form signup-form" method="post" novalidate>
+    <input type="hidden" name="csrf" value="1f09bf66a11115598c3796e1514f1e003565357b1ed0126764174f62b0106ed4">
+    <div class="fields">
+      <div><label for="business">Business name</label><input id="business" name="business_name" placeholder="Enter business name" autocomplete="organization" value="" required></div>
+      <div><label for="owner">Owner name</label><input id="owner" name="owner_name" placeholder="Enter owner name" autocomplete="name" value="" required></div>
+      <div><label for="vendor-email">Email</label><input id="vendor-email" type="email" name="email" placeholder="vendor@redlineroyale.test" autocomplete="email" value="" required></div>
+      <div><label for="phone">Phone number</label><input id="phone" type="tel" name="phone" placeholder="Enter phone number" autocomplete="tel" value="" required></div>
+      <div class="vendor-address"><label for="address">Business address</label><input id="address" name="business_address" placeholder="Enter business address" autocomplete="street-address" value="" required></div>
+      <div><label for="vendor-password">Password</label><div class="password-control"><input id="vendor-password" type="password" name="password" minlength="8" placeholder="Demo123!" autocomplete="new-password" required><button class="password-toggle" type="button" data-password-toggle aria-controls="vendor-password" aria-pressed="false">Show</button></div></div>
+      <div><label for="vendor-confirm">Confirm password</label><div class="password-control"><input id="vendor-confirm" type="password" name="password_confirm" minlength="8" placeholder="Demo123!" autocomplete="new-password" required><button class="password-toggle" type="button" data-password-toggle aria-controls="vendor-confirm" aria-pressed="false">Show</button></div></div>
+    </div>
+    <button type="submit">Create vendor account</button>
+    <p class="static-demo-note" role="status">Static prototype: account creation and login require the PHP/database back end.</p>
+    <p class="auth-link"><a href="../vendor/login.html">Already a vendor? Sign in</a></p>
+  </form>
+  <p class="vendor-note">Shopping instead? <a href="../vendor/register.html">Create a customer account</a></p>
+</section>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <p class="footer-copy">&copy; 2026 Redline Royale. All rights reserved.</p>
+  <p class="footer-disclaimer">Redline Royale is a fictitious business created for EC3352, a university course.</p>
+</footer>
+<script src="../assets/js/static-demo.js" defer></script>
+<script src="../assets/js/app.js" defer></script>
+</body>
+</html>
