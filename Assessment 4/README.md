@@ -7,6 +7,20 @@
 
 Redline Royale is a fictitious royal-heritage menswear marketplace implemented as a complete PHP/MySQL web application with customer, vendor and administrator portals.
 
+## Access the working website
+
+This is a server-side PHP/MySQL assignment, so it needs a PHP+MySQL host; no public hosting is configured for this coursework. Use either of these working local server links after setup:
+
+- **XAMPP / Apache:** `http://localhost/Redline_Royale/` (extract the ZIP into your web root first)
+- **PHP built-in server (no Apache needed):** open `http://127.0.0.1:8011/Redline_Royale/` after starting:
+  ```bash
+  php -S 127.0.0.1:8011 -t <path-to-web-root>
+  ```
+  Make sure `includes/config.php` matches your MySQL port (`3306` by default; change to `3307` if that is where your server runs).
+- **Source code:** https://github.com/Bishu112/00022140_BishwambharThakur_EC3352_Assignment2/tree/main/Assessment%204
+
+The demo accounts below work on this local server.
+
 ## Submission files
 
 | File | Description |
